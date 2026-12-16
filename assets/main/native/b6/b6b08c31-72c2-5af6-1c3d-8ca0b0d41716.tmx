@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<map version="1.4" tiledversion="1.4.3" orientation="orthogonal" renderorder="right-down" width="96" height="128" tilewidth="32" tileheight="32" infinite="0" nextlayerid="20" nextobjectid="122">
-<properties><property name="displayName" value="地铁封锁区"/></properties>
+<map version="1.4" tiledversion="1.4.3" orientation="orthogonal" renderorder="right-down" width="96" height="128" tilewidth="32" tileheight="32" infinite="0" nextlayerid="20" nextobjectid="179">
+<properties><property name="displayName" value="地铁封锁区"/><property name="spawn-initial" type="int" value="22"/><property name="spawn-cap" type="int" value="36"/><property name="spawn-batch" type="int" value="3"/><property name="spawn-interval" type="float" value="2"/></properties>
 <tileset firstgid="1" name="Ground" tilewidth="32" tileheight="32" spacing="2" margin="1" tilecount="24" columns="24">
   <image source="terrain.png" width="816" height="34"/>
 </tileset>
@@ -14,6 +14,10 @@
 <tileset firstgid="32" name="yard-fence" tilewidth="203" tileheight="102" tilecount="1" columns="1"><image source="props/yard-fence.png" width="203" height="102"/></tileset>
 <tileset firstgid="33" name="street-planter" tilewidth="212" tileheight="119" tilecount="1" columns="1"><image source="props/street-planter.png" width="212" height="119"/></tileset>
 <tileset firstgid="34" name="service-booth" tilewidth="202" tileheight="192" tilecount="1" columns="1"><image source="props/service-booth.png" width="202" height="192"/></tileset>
+<tileset firstgid="35" name="noodle-shop" tilewidth="280" tileheight="231" tilecount="1" columns="1"><image source="props/noodle-shop.png" width="280" height="231"/></tileset>
+<tileset firstgid="36" name="neon-store" tilewidth="280" tileheight="237" tilecount="1" columns="1"><image source="props/neon-store.png" width="280" height="237"/></tileset>
+<tileset firstgid="37" name="street-tree" tilewidth="162" tileheight="169" tilecount="1" columns="1"><image source="props/street-tree.png" width="162" height="169"/></tileset>
+<tileset firstgid="38" name="vending" tilewidth="108" tileheight="99" tilecount="1" columns="1"><image source="props/vending.png" width="108" height="99"/></tileset>
 <layer id="1" name="Ground-01" width="96" height="128"><data encoding="csv">
 4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,
 3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
@@ -1971,126 +1975,183 @@
   <object id="4" name="apartment-block" gid="29" x="992" y="256" width="333" height="161"/>
   <object id="5" name="apartment-block" gid="29" x="2496" y="265.6" width="425" height="165"/>
   <object id="6" name="shop-block" gid="30" x="512" y="268.8" width="385" height="167"/>
-  <object id="7" name="streetlamp" gid="28" x="905.6" y="678.4" width="39" height="83"/>
-  <object id="8" name="apartment-block" gid="29" x="1772.8" y="723.2" width="238" height="150"/>
-  <object id="9" name="service-booth" gid="34" x="2416" y="841.6" width="106" height="101"/>
-  <object id="10" name="service-booth" gid="34" x="1900.8" y="880" width="115" height="109"/>
-  <object id="11" name="streetlamp" gid="28" x="2460.8" y="908.8" width="44" height="93"/>
-  <object id="12" name="shop-block" gid="30" x="492.8" y="944" width="363" height="196"/>
-  <object id="13" name="apartment-block" gid="29" x="1068.8" y="1004.8" width="289" height="198"/>
-  <object id="14" name="yard-fence" gid="32" x="1894.4" y="1040" width="137" height="42"/>
-  <object id="15" name="streetlamp" gid="28" x="419.2" y="1257.6" width="43" height="91"/>
-  <object id="16" name="apartment-block" gid="29" x="492.8" y="1267.2" width="374" height="224"/>
-  <object id="17" name="city-bus" gid="31" x="2051.2" y="1366.4" width="315" height="151"/>
-  <object id="18" name="streetlamp" gid="28" x="1920" y="1539.2" width="44" height="93"/>
-  <object id="19" name="traffic-barrier" gid="27" x="2454.4" y="1548.8" width="77" height="49"/>
-  <object id="20" name="shop-block" gid="30" x="1068.8" y="1571.2" width="278" height="220"/>
-  <object id="21" name="streetlamp" gid="28" x="988.8" y="1651.2" width="39" height="83"/>
-  <object id="22" name="traffic-barrier" gid="27" x="262.4" y="1689.6" width="76" height="49"/>
-  <object id="23" name="yard-fence" gid="32" x="1884.8" y="1705.6" width="224" height="47"/>
-  <object id="24" name="yard-fence" gid="32" x="2409.6" y="1705.6" width="122" height="46"/>
-  <object id="25" name="wrecked-car" gid="26" x="2700.8" y="1712" width="150" height="135"/>
-  <object id="26" name="street-planter" gid="33" x="1555.2" y="1811.2" width="103" height="47"/>
-  <object id="27" name="shop-block" gid="30" x="489.6" y="1865.6" width="369" height="226"/>
-  <object id="28" name="streetlamp" gid="28" x="1376" y="1897.6" width="45" height="95"/>
-  <object id="29" name="subway-entrance" gid="25" x="1100.8" y="1923.2" width="286" height="244"/>
-  <object id="30" name="street-planter" gid="33" x="1856" y="2086.4" width="137" height="53"/>
-  <object id="31" name="streetlamp" gid="28" x="220.8" y="2137.6" width="43" height="91"/>
-  <object id="32" name="streetlamp" gid="28" x="2617.6" y="2246.4" width="45" height="95"/>
-  <object id="33" name="street-planter" gid="33" x="1155.2" y="2313.6" width="123" height="48"/>
-  <object id="34" name="street-planter" gid="33" x="1753.6" y="2323.2" width="118" height="46"/>
-  <object id="35" name="yard-fence" gid="32" x="1894.4" y="2579.2" width="322" height="47"/>
-  <object id="36" name="yard-fence" gid="32" x="2224" y="2579.2" width="328" height="47"/>
-  <object id="37" name="apartment-block" gid="29" x="489.6" y="2598.4" width="102" height="164"/>
-  <object id="38" name="service-booth" gid="34" x="1913.6" y="2700.8" width="105" height="100"/>
-  <object id="39" name="wrecked-car" gid="26" x="2304" y="2771.2" width="147" height="132"/>
-  <object id="40" name="shop-block" gid="30" x="864" y="2790.4" width="468" height="219"/>
-  <object id="41" name="streetlamp" gid="28" x="2537.6" y="2835.2" width="44" height="93"/>
-  <object id="42" name="streetlamp" gid="28" x="1718.4" y="2937.6" width="42" height="89"/>
-  <object id="43" name="wrecked-car" gid="26" x="1958.4" y="3075.2" width="142" height="128"/>
-  <object id="44" name="wrecked-car" gid="26" x="2339.2" y="3238.4" width="132" height="119"/>
-  <object id="45" name="apartment-block" gid="29" x="864" y="3286.4" width="463" height="209"/>
-  <object id="46" name="yard-fence" gid="32" x="1900.8" y="3312" width="178" height="46"/>
-  <object id="47" name="yard-fence" gid="32" x="2345.6" y="3312" width="193" height="46"/>
-  <object id="48" name="streetlamp" gid="28" x="803.2" y="3360" width="41" height="87"/>
-  <object id="49" name="streetlamp" gid="28" x="2345.6" y="3392" width="44" height="93"/>
-  <object id="50" name="streetlamp" gid="28" x="518.4" y="3462.4" width="44" height="93"/>
-  <object id="51" name="shop-block" gid="30" x="857.6" y="3510.4" width="442" height="149"/>
-  <object id="52" name="wrecked-car" gid="26" x="1190.4" y="3673.6" width="138" height="124"/>
-  <object id="53" name="shop-block" gid="30" x="153.6" y="4051.2" width="401" height="201"/>
-  <object id="54" name="shop-block" gid="30" x="1728" y="4051.2" width="374" height="192"/>
-  <object id="55" name="apartment-block" gid="29" x="2304" y="4076.8" width="558" height="214"/>
-  <object id="56" name="apartment-block" gid="29" x="768" y="4086.4" width="584" height="206"/>
+  <object id="7" name="neon-store" gid="36" x="1344" y="278.4" width="252" height="213"/>
+  <object id="8" name="street-tree" gid="37" x="1600" y="281.6" width="100" height="104"/>
+  <object id="9" name="streetlamp" gid="28" x="736" y="284.8" width="42" height="89"/>
+  <object id="10" name="streetlamp" gid="28" x="1504" y="286.4" width="42" height="89"/>
+  <object id="11" name="streetlamp" gid="28" x="2755.2" y="286.4" width="41" height="87"/>
+  <object id="12" name="street-tree" gid="37" x="32" y="569.6" width="118" height="123"/>
+  <object id="13" name="streetlamp" gid="28" x="905.6" y="678.4" width="39" height="83"/>
+  <object id="14" name="apartment-block" gid="29" x="1772.8" y="723.2" width="238" height="150"/>
+  <object id="15" name="street-tree" gid="37" x="2915.2" y="726.4" width="148" height="154"/>
+  <object id="16" name="vending" gid="38" x="1059.2" y="761.6" width="88" height="81"/>
+  <object id="17" name="street-tree" gid="37" x="780.8" y="766.4" width="103" height="107"/>
+  <object id="18" name="street-tree" gid="37" x="515.2" y="768" width="134" height="140"/>
+  <object id="19" name="streetlamp" gid="28" x="118.4" y="832" width="38" height="81"/>
+  <object id="20" name="service-booth" gid="34" x="2416" y="841.6" width="106" height="101"/>
+  <object id="21" name="service-booth" gid="34" x="1900.8" y="880" width="115" height="109"/>
+  <object id="22" name="streetlamp" gid="28" x="2460.8" y="908.8" width="44" height="93"/>
+  <object id="23" name="shop-block" gid="30" x="492.8" y="944" width="363" height="196"/>
+  <object id="24" name="apartment-block" gid="29" x="1068.8" y="1004.8" width="289" height="198"/>
+  <object id="25" name="yard-fence" gid="32" x="1894.4" y="1040" width="137" height="42"/>
+  <object id="26" name="streetlamp" gid="28" x="2913.6" y="1062.4" width="39" height="83"/>
+  <object id="27" name="street-tree" gid="37" x="1763.2" y="1068.8" width="120" height="125"/>
+  <object id="28" name="streetlamp" gid="28" x="1331.2" y="1104" width="41" height="87"/>
+  <object id="29" name="street-tree" gid="37" x="19.2" y="1196.8" width="137" height="143"/>
+  <object id="30" name="streetlamp" gid="28" x="419.2" y="1257.6" width="43" height="91"/>
+  <object id="31" name="apartment-block" gid="29" x="492.8" y="1267.2" width="374" height="224"/>
+  <object id="32" name="street-tree" gid="37" x="1206.4" y="1273.6" width="154" height="161"/>
+  <object id="33" name="city-bus" gid="31" x="2051.2" y="1366.4" width="315" height="151"/>
+  <object id="34" name="street-tree" gid="37" x="2913.6" y="1424" width="138" height="144"/>
+  <object id="35" name="streetlamp" gid="28" x="1763.2" y="1513.6" width="40" height="85"/>
+  <object id="36" name="streetlamp" gid="28" x="1920" y="1539.2" width="44" height="93"/>
+  <object id="37" name="streetlamp" gid="28" x="116.8" y="1544" width="39" height="83"/>
+  <object id="38" name="traffic-barrier" gid="27" x="2454.4" y="1548.8" width="77" height="49"/>
+  <object id="39" name="shop-block" gid="30" x="1068.8" y="1571.2" width="278" height="220"/>
+  <object id="40" name="street-tree" gid="37" x="640" y="1638.4" width="143" height="149"/>
+  <object id="41" name="streetlamp" gid="28" x="988.8" y="1651.2" width="39" height="83"/>
+  <object id="42" name="traffic-barrier" gid="27" x="262.4" y="1689.6" width="76" height="49"/>
+  <object id="43" name="yard-fence" gid="32" x="1884.8" y="1705.6" width="224" height="47"/>
+  <object id="44" name="yard-fence" gid="32" x="2409.6" y="1705.6" width="122" height="46"/>
+  <object id="45" name="wrecked-car" gid="26" x="2700.8" y="1712" width="150" height="135"/>
+  <object id="46" name="street-planter" gid="33" x="1555.2" y="1811.2" width="103" height="47"/>
+  <object id="47" name="street-tree" gid="37" x="14.4" y="1824" width="141" height="147"/>
+  <object id="48" name="streetlamp" gid="28" x="2915.2" y="1849.6" width="42" height="89"/>
+  <object id="49" name="shop-block" gid="30" x="489.6" y="1865.6" width="369" height="226"/>
+  <object id="50" name="streetlamp" gid="28" x="1376" y="1897.6" width="45" height="95"/>
+  <object id="51" name="subway-entrance" gid="25" x="1100.8" y="1923.2" width="286" height="244"/>
+  <object id="52" name="street-tree" gid="37" x="2444.8" y="1942.4" width="138" height="144"/>
+  <object id="53" name="streetlamp" gid="28" x="780.8" y="1948.8" width="44" height="93"/>
+  <object id="54" name="street-planter" gid="33" x="1856" y="2086.4" width="137" height="53"/>
+  <object id="55" name="streetlamp" gid="28" x="220.8" y="2137.6" width="43" height="91"/>
+  <object id="56" name="streetlamp" gid="28" x="2617.6" y="2246.4" width="45" height="95"/>
+  <object id="57" name="street-tree" gid="37" x="32" y="2252.8" width="122" height="127"/>
+  <object id="58" name="street-planter" gid="33" x="1155.2" y="2313.6" width="123" height="48"/>
+  <object id="59" name="street-planter" gid="33" x="1753.6" y="2323.2" width="118" height="46"/>
+  <object id="60" name="street-tree" gid="37" x="2913.6" y="2358.4" width="144" height="150"/>
+  <object id="61" name="vending" gid="38" x="838.4" y="2384" width="83" height="76"/>
+  <object id="62" name="vending" gid="38" x="2528" y="2454.4" width="62" height="57"/>
+  <object id="63" name="streetlamp" gid="28" x="120" y="2496" width="39" height="83"/>
+  <object id="64" name="street-tree" gid="37" x="1920" y="2512" width="143" height="149"/>
+  <object id="65" name="vending" gid="38" x="1059.2" y="2515.2" width="86" height="79"/>
+  <object id="66" name="noodle-shop" gid="35" x="2320" y="2524.8" width="222" height="183"/>
+  <object id="67" name="street-tree" gid="37" x="1238.4" y="2576" width="133" height="139"/>
+  <object id="68" name="yard-fence" gid="32" x="1894.4" y="2579.2" width="322" height="47"/>
+  <object id="69" name="yard-fence" gid="32" x="2224" y="2579.2" width="328" height="47"/>
+  <object id="70" name="apartment-block" gid="29" x="489.6" y="2598.4" width="102" height="164"/>
+  <object id="71" name="streetlamp" gid="28" x="2913.6" y="2697.6" width="39" height="83"/>
+  <object id="72" name="service-booth" gid="34" x="1913.6" y="2700.8" width="105" height="100"/>
+  <object id="73" name="street-tree" gid="37" x="1764.8" y="2771.2" width="116" height="121"/>
+  <object id="74" name="wrecked-car" gid="26" x="2304" y="2771.2" width="147" height="132"/>
+  <object id="75" name="shop-block" gid="30" x="864" y="2790.4" width="468" height="219"/>
+  <object id="76" name="street-tree" gid="37" x="12.8" y="2828.8" width="140" height="146"/>
+  <object id="77" name="streetlamp" gid="28" x="1331.2" y="2832" width="40" height="85"/>
+  <object id="78" name="street-tree" gid="37" x="481.6" y="2835.2" width="120" height="125"/>
+  <object id="79" name="streetlamp" gid="28" x="2537.6" y="2835.2" width="44" height="93"/>
+  <object id="80" name="streetlamp" gid="28" x="558.4" y="2931.2" width="39" height="83"/>
+  <object id="81" name="streetlamp" gid="28" x="1718.4" y="2937.6" width="42" height="89"/>
+  <object id="82" name="wrecked-car" gid="26" x="1958.4" y="3075.2" width="142" height="128"/>
+  <object id="83" name="street-tree" gid="37" x="2913.6" y="3110.4" width="141" height="147"/>
+  <object id="84" name="street-tree" gid="37" x="483.2" y="3116.8" width="119" height="124"/>
+  <object id="85" name="vending" gid="38" x="833.6" y="3161.6" width="59" height="54"/>
+  <object id="86" name="streetlamp" gid="28" x="116.8" y="3174.4" width="39" height="83"/>
+  <object id="87" name="wrecked-car" gid="26" x="2339.2" y="3238.4" width="132" height="119"/>
+  <object id="88" name="street-tree" gid="37" x="1763.2" y="3257.6" width="118" height="123"/>
+  <object id="89" name="apartment-block" gid="29" x="864" y="3286.4" width="463" height="209"/>
+  <object id="90" name="yard-fence" gid="32" x="1900.8" y="3312" width="178" height="46"/>
+  <object id="91" name="yard-fence" gid="32" x="2345.6" y="3312" width="193" height="46"/>
+  <object id="92" name="streetlamp" gid="28" x="803.2" y="3360" width="41" height="87"/>
+  <object id="93" name="streetlamp" gid="28" x="2345.6" y="3392" width="44" height="93"/>
+  <object id="94" name="noodle-shop" gid="35" x="481.6" y="3419.2" width="123" height="101"/>
+  <object id="95" name="vending" gid="38" x="835.2" y="3422.72" width="71" height="65"/>
+  <object id="96" name="streetlamp" gid="28" x="908.8" y="3422.72" width="38" height="81"/>
+  <object id="97" name="street-tree" gid="37" x="19.2" y="3449.6" width="131" height="137"/>
+  <object id="98" name="streetlamp" gid="28" x="518.4" y="3462.4" width="44" height="93"/>
+  <object id="99" name="streetlamp" gid="28" x="2913.6" y="3488" width="40" height="85"/>
+  <object id="100" name="shop-block" gid="30" x="936" y="3510.4" width="410" height="149"/>
+  <object id="101" name="streetlamp" gid="28" x="1763.2" y="3516.8" width="38" height="81"/>
+  <object id="102" name="wrecked-car" gid="26" x="1190.4" y="3673.6" width="138" height="124"/>
+  <object id="103" name="street-tree" gid="37" x="2913.6" y="3801.6" width="138" height="144"/>
+  <object id="104" name="streetlamp" gid="28" x="1577.6" y="3864" width="39" height="83"/>
+  <object id="105" name="street-tree" gid="37" x="480" y="3977.6" width="113" height="118"/>
+  <object id="106" name="street-tree" gid="37" x="768" y="3990.4" width="124" height="129"/>
+  <object id="107" name="street-tree" gid="37" x="2155.2" y="4009.6" width="140" height="146"/>
+  <object id="108" name="neon-store" gid="36" x="560" y="4022.4" width="201" height="170"/>
+  <object id="109" name="shop-block" gid="30" x="153.6" y="4051.2" width="401" height="201"/>
+  <object id="110" name="shop-block" gid="30" x="1728" y="4051.2" width="374" height="192"/>
+  <object id="111" name="noodle-shop" gid="35" x="1417.6" y="4076.8" width="241" height="199"/>
+  <object id="112" name="apartment-block" gid="29" x="2304" y="4076.8" width="558" height="214"/>
+  <object id="113" name="apartment-block" gid="29" x="768" y="4086.4" width="584" height="206"/>
 </objectgroup>
 <objectgroup id="17" name="Collision" visible="0" color="#e98169" offsetx="0" offsety="0">
-  <object id="57" name="Block-1" x="0" y="0" width="3072" height="128"/>
-  <object id="58" name="Block-2" x="0" y="128" width="2048" height="160"/>
-  <object id="59" name="Block-3" x="2464" y="128" width="608" height="160"/>
-  <object id="60" name="Block-4" x="0" y="288" width="160" height="3552"/>
-  <object id="61" name="Block-5" x="2912" y="288" width="160" height="3552"/>
-  <object id="62" name="Block-6" x="480" y="608" width="416" height="672"/>
-  <object id="63" name="Block-7" x="1056" y="608" width="320" height="992"/>
-  <object id="64" name="Block-8" x="1760" y="608" width="288" height="128"/>
-  <object id="65" name="Block-9" x="2368" y="608" width="224" height="128"/>
-  <object id="66" name="Block-10" x="1760" y="736" width="128" height="384"/>
-  <object id="67" name="Block-11" x="2528" y="736" width="64" height="992"/>
-  <object id="68" name="Block-12" x="480" y="1440" width="416" height="512"/>
-  <object id="69" name="Block-13" x="1760" y="1440" width="128" height="224"/>
-  <object id="70" name="Block-14" x="2144" y="1728" width="32" height="224"/>
-  <object id="71" name="Block-15" x="2400" y="1728" width="192" height="224"/>
-  <object id="72" name="Block-16" x="480" y="2272" width="128" height="1152"/>
-  <object id="73" name="Block-17" x="832" y="2272" width="224" height="160"/>
-  <object id="74" name="Block-18" x="2144" y="2272" width="448" height="160"/>
-  <object id="75" name="Block-19" x="832" y="2432" width="544" height="416"/>
-  <object id="76" name="Block-20" x="1760" y="2432" width="832" height="128"/>
-  <object id="77" name="Block-21" x="1760" y="2560" width="128" height="768"/>
-  <object id="78" name="Block-22" x="2560" y="2560" width="32" height="288"/>
-  <object id="79" name="Block-23" x="832" y="3040" width="544" height="384"/>
-  <object id="80" name="Block-24" x="2560" y="3104" width="32" height="224"/>
-  <object id="81" name="Block-25" x="1760" y="3328" width="320" height="192"/>
-  <object id="82" name="Block-26" x="2336" y="3328" width="256" height="192"/>
-  <object id="83" name="Block-27" x="928" y="3424" width="448" height="96"/>
-  <object id="84" name="Block-28" x="0" y="3840" width="3072" height="256"/>
-  <object id="85" name="Block-29" x="2083.2" y="1289.6" width="259.2" height="64"/>
-  <object id="86" name="Block-30" x="1894.4" y="1027.2" width="136" height="14.4"/>
-  <object id="87" name="Block-31" x="1884.8" y="1689.6" width="224" height="16"/>
-  <object id="88" name="Block-32" x="2409.6" y="1689.6" width="121.6" height="16"/>
-  <object id="89" name="Block-33" x="1107.2" y="1852.8" width="276.8" height="70.4"/>
-  <object id="90" name="Block-34" x="1558.4" y="1779.2" width="97.6" height="28.8"/>
-  <object id="91" name="Block-35" x="1859.2" y="2052.8" width="129.6" height="30.4"/>
-  <object id="92" name="Block-36" x="1158.4" y="2286.4" width="118.4" height="24"/>
-  <object id="93" name="Block-37" x="1756.8" y="2294.4" width="112" height="25.6"/>
-  <object id="94" name="Block-38" x="1894.4" y="2560" width="323.2" height="19.2"/>
-  <object id="95" name="Block-39" x="2224" y="2560" width="328" height="19.2"/>
-  <object id="96" name="Block-40" x="1900.8" y="3296" width="177.6" height="16"/>
-  <object id="97" name="Block-41" x="2345.6" y="3296" width="192" height="16"/>
-  <object id="98" name="Block-42" x="1920" y="2649.6" width="97.6" height="49.6"/>
-  <object id="99" name="Block-43" x="2313.6" y="2728" width="134.4" height="41.6"/>
-  <object id="100" name="Block-44" x="1968" y="3028.8" width="128" height="43.2"/>
-  <object id="101" name="Block-45" x="2348.8" y="3195.2" width="121.6" height="41.6"/>
-  <object id="102" name="Block-46" x="2713.6" y="1667.2" width="132.8" height="41.6"/>
-  <object id="103" name="Block-47" x="265.6" y="1673.6" width="68.8" height="16"/>
-  <object id="104" name="Block-48" x="1201.6" y="3628.8" width="124.8" height="41.6"/>
+  <object id="114" name="Block-1" x="0" y="0" width="3072" height="128"/>
+  <object id="115" name="Block-2" x="0" y="128" width="2048" height="160"/>
+  <object id="116" name="Block-3" x="2464" y="128" width="608" height="160"/>
+  <object id="117" name="Block-4" x="0" y="288" width="160" height="3552"/>
+  <object id="118" name="Block-5" x="2912" y="288" width="160" height="3552"/>
+  <object id="119" name="Block-6" x="480" y="608" width="416" height="672"/>
+  <object id="120" name="Block-7" x="1056" y="608" width="320" height="992"/>
+  <object id="121" name="Block-8" x="1760" y="608" width="288" height="128"/>
+  <object id="122" name="Block-9" x="2368" y="608" width="224" height="128"/>
+  <object id="123" name="Block-10" x="1760" y="736" width="128" height="384"/>
+  <object id="124" name="Block-11" x="2528" y="736" width="64" height="992"/>
+  <object id="125" name="Block-12" x="480" y="1440" width="416" height="512"/>
+  <object id="126" name="Block-13" x="1760" y="1440" width="128" height="224"/>
+  <object id="127" name="Block-14" x="2144" y="1728" width="32" height="224"/>
+  <object id="128" name="Block-15" x="2400" y="1728" width="192" height="224"/>
+  <object id="129" name="Block-16" x="480" y="2272" width="128" height="1152"/>
+  <object id="130" name="Block-17" x="832" y="2272" width="224" height="160"/>
+  <object id="131" name="Block-18" x="2144" y="2272" width="448" height="160"/>
+  <object id="132" name="Block-19" x="832" y="2432" width="544" height="416"/>
+  <object id="133" name="Block-20" x="1760" y="2432" width="832" height="128"/>
+  <object id="134" name="Block-21" x="1760" y="2560" width="128" height="768"/>
+  <object id="135" name="Block-22" x="2560" y="2560" width="32" height="288"/>
+  <object id="136" name="Block-23" x="832" y="3040" width="544" height="384"/>
+  <object id="137" name="Block-24" x="2560" y="3104" width="32" height="224"/>
+  <object id="138" name="Block-25" x="1760" y="3328" width="320" height="192"/>
+  <object id="139" name="Block-26" x="2336" y="3328" width="256" height="192"/>
+  <object id="140" name="Block-27" x="928" y="3424" width="448" height="96"/>
+  <object id="141" name="Block-28" x="0" y="3840" width="3072" height="256"/>
+  <object id="142" name="Block-29" x="2083.2" y="1289.6" width="259.2" height="64"/>
+  <object id="143" name="Block-30" x="1894.4" y="1027.2" width="136" height="14.4"/>
+  <object id="144" name="Block-31" x="1884.8" y="1689.6" width="224" height="16"/>
+  <object id="145" name="Block-32" x="2409.6" y="1689.6" width="121.6" height="16"/>
+  <object id="146" name="Block-33" x="1107.2" y="1852.8" width="276.8" height="70.4"/>
+  <object id="147" name="Block-34" x="1558.4" y="1779.2" width="97.6" height="28.8"/>
+  <object id="148" name="Block-35" x="1859.2" y="2052.8" width="129.6" height="30.4"/>
+  <object id="149" name="Block-36" x="1158.4" y="2286.4" width="118.4" height="24"/>
+  <object id="150" name="Block-37" x="1756.8" y="2294.4" width="112" height="25.6"/>
+  <object id="151" name="Block-38" x="1894.4" y="2560" width="323.2" height="19.2"/>
+  <object id="152" name="Block-39" x="2224" y="2560" width="328" height="19.2"/>
+  <object id="153" name="Block-40" x="1900.8" y="3296" width="177.6" height="16"/>
+  <object id="154" name="Block-41" x="2345.6" y="3296" width="192" height="16"/>
+  <object id="155" name="Block-42" x="1920" y="2649.6" width="97.6" height="49.6"/>
+  <object id="156" name="Block-43" x="2313.6" y="2728" width="134.4" height="41.6"/>
+  <object id="157" name="Block-44" x="1968" y="3028.8" width="128" height="43.2"/>
+  <object id="158" name="Block-45" x="2348.8" y="3195.2" width="121.6" height="41.6"/>
+  <object id="159" name="Block-46" x="2713.6" y="1667.2" width="132.8" height="41.6"/>
+  <object id="160" name="Block-47" x="265.6" y="1673.6" width="68.8" height="16"/>
+  <object id="161" name="Block-48" x="1201.6" y="3628.8" width="124.8" height="41.6"/>
 </objectgroup>
 <objectgroup id="18" name="Spawns" color="#95db9f" offsetx="0" offsety="0">
-  <object id="105" name="Player" type="spawn" x="704" y="3552"><point/></object>
-  <object id="106" name="Enemy-1" type="spawn" x="585.6" y="3609.6"><point/></object>
-  <object id="107" name="Enemy-2" type="spawn" x="848" y="3494.4"><point/></object>
-  <object id="108" name="Enemy-3" type="spawn" x="643.2" y="3372.8"><point/></object>
-  <object id="109" name="Enemy-4" type="spawn" x="675.2" y="3372.8"><point/></object>
-  <object id="110" name="Enemy-5" type="spawn" x="320" y="960"><point/></object>
-  <object id="111" name="Enemy-6" type="spawn" x="1568" y="416"><point/></object>
-  <object id="112" name="Enemy-7" type="spawn" x="2240" y="928"><point/></object>
-  <object id="113" name="Enemy-8" type="spawn" x="2784" y="2048"><point/></object>
-  <object id="114" name="Enemy-9" type="spawn" x="2304" y="3040"><point/></object>
-  <object id="115" name="Enemy-10" type="spawn" x="288" y="2656"><point/></object>
+  <object id="162" name="Player" type="spawn" x="704" y="3552"><point/></object>
+  <object id="163" name="Enemy-1" type="spawn" x="585.6" y="3609.6"><point/></object>
+  <object id="164" name="Enemy-2" type="spawn" x="848" y="3494.4"><point/></object>
+  <object id="165" name="Enemy-3" type="spawn" x="643.2" y="3372.8"><point/></object>
+  <object id="166" name="Enemy-4" type="spawn" x="675.2" y="3372.8"><point/></object>
+  <object id="167" name="Enemy-5" type="spawn" x="320" y="960"><point/></object>
+  <object id="168" name="Enemy-6" type="spawn" x="1568" y="416"><point/></object>
+  <object id="169" name="Enemy-7" type="spawn" x="2240" y="928"><point/></object>
+  <object id="170" name="Enemy-8" type="spawn" x="2784" y="2048"><point/></object>
+  <object id="171" name="Enemy-9" type="spawn" x="2304" y="3040"><point/></object>
+  <object id="172" name="Enemy-10" type="spawn" x="288" y="2656"><point/></object>
 </objectgroup>
 <objectgroup id="19" name="Drops" color="#dc9aee" offsetx="0" offsety="0">
-  <object id="116" name="Drop-1" type="weapon" x="2272" y="3088"><point/></object>
-  <object id="117" name="Drop-2" type="armor" x="2208" y="368"><point/></object>
-  <object id="118" name="Drop-3" type="armor" x="960" y="1536"><point/></object>
-  <object id="119" name="Drop-4" type="armor" x="1888" y="2016"><point/></object>
-  <object id="120" name="ChainAmmo" type="chain-ammo" x="704" y="3595.2"><point/></object>
-  <object id="121" name="FrostAmmo" type="frost-ammo" x="768" y="3552"><point/></object>
+  <object id="173" name="Drop-1" type="weapon" x="2272" y="3088"><point/></object>
+  <object id="174" name="Drop-2" type="armor" x="2208" y="368"><point/></object>
+  <object id="175" name="Drop-3" type="armor" x="960" y="1536"><point/></object>
+  <object id="176" name="Drop-4" type="armor" x="1888" y="2016"><point/></object>
+  <object id="177" name="ChainAmmo" type="chain-ammo" x="704" y="3595.2"><point/></object>
+  <object id="178" name="FrostAmmo" type="frost-ammo" x="768" y="3552"><point/></object>
 </objectgroup>
 </map>
